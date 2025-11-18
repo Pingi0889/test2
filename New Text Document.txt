@@ -1,0 +1,13 @@
+Ideen:
+Die Beschreibung für das Lagerfeuer muss angepasst werden und den neuen Gruppenparameter entsprechend angepasst werden.
+Bilder der Gebäude sind zu klein
+Ebenso sollte das Lagerfeuer eine komplexe GUI bekommen mit Optionen zu Handhabung, Nutzung etc.
+Das Verletzungsrisiko sollte während Forschung drastisch steigern.
+
+
+Bugs:
+Freie Mitglieder verbrauchen genausoviel Nahrung wie passive Sammler.
+Während der Forschung, werden die Forscher nicht als aktive Forscher gelistet und verbrauchen nicht mehr Nahrung. 
+
+Die gefühlte Temperatur sollte abhängig von der Durschnittstemperatur des 
+ 
